@@ -33,3 +33,9 @@ func TestLoadIntsFromFile(t *testing.T) {
 	result := loadIntsFromFile("input/test_day1.txt")
 	assert.EqualValues(t, expected, result)
 }
+
+func TestLoadStringFromFile(t *testing.T) {
+	expected := "roygbv"
+	result := loadStringFromFile("input/test_day2_1.txt")
+	assert.Equal(t, expected, result)
+}

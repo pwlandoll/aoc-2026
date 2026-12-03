@@ -8,8 +8,9 @@ import (
 )
 
 func main() {
-	fmt.Println(Day1Part1(loadIntsFromFile("input/day1.txt")))
-	fmt.Println(Day1Part2(loadIntsFromFile("input/day1.txt")))
+	// fmt.Println(Day1Part1(loadIntsFromFile("input/day1.txt")))
+	// fmt.Println(Day1Part2(loadIntsFromFile("input/day1.txt")))
+	fmt.Println(Day2Part1(loadStringFromFile("input/day2.txt")))
 }
 
 func loadIntsFromFile(path string) []int {
@@ -30,4 +31,9 @@ func loadIntsFromFile(path string) []int {
 	}
 
 	return result
+}
+
+func loadStringFromFile(path string) string {
+	result, _ := os.ReadFile(path)
+	return string(result)
 }
